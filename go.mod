@@ -6,7 +6,7 @@ require (
 	cloud.google.com/go/pubsub/v2 v2.9.0
 	cloud.google.com/go/storage v1.71.1
 	github.com/carabiner-dev/signer v0.6.2
-	github.com/carabiner-dev/vcslocator v0.5.1
+	github.com/carabiner-dev/vcslocator v0.5.2
 	github.com/go-git/go-git/v5 v5.19.3
 	github.com/google/go-containerregistry v0.22.1
 	github.com/google/go-github/v90 v90.0.0
